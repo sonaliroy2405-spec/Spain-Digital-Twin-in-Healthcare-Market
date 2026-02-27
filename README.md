@@ -1,1 +1,0 @@
-# Spain-Digital-Twin-in-Healthcare-Market
